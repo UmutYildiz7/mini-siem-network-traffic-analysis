@@ -1,0 +1,25 @@
+mini_siem klasörü oluşturdum 
+mini_siem.py dosyamı içine koydum
+
+python --version
+& "C:\Program Files\Wireshark\tshark.exe" -v
+& "C:\Program Files\Wireshark\tshark.exe" -D
+kodlarıyla versiyonları vs belirledim.
+
+Deney 1 de
+wireshark ta paket yakaladım paket yakalarken farklı eğitim sitelerine giriş yaptım. wiresharkta trafik.pcapng dosyasını oluşturdum.
+
+Deney 2 de
+python mini_siem.py --pcap trafik.pcapng komutuyla analiz yaptım.
+
+Deney 3 te
+python mini_siem.py --interface 2 komutuyla canlı analiz yaptım 
+
+Deney 4 te
+wiresharkta filtreleri deneyerek gelen çıktıları inceledim.
+
+Deney 5 te
+varsayılan eşik değeriyle analiz yaptım. Daha sonra varsayılan eşik değerini 3 ve 100 olarak değiştirip tekrar analiz yaptım.
+
+Deney 6 da 
+wiresharkta http.request filtresiyle çıkan paketleri inceleyip gereken bilgileri yazdım.
